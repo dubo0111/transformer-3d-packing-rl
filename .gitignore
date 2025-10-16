@@ -1,5 +1,7 @@
 reference/
 context/
+converge.xml
+
 
 # Claude
 CLAUDE.md
@@ -77,3 +79,4 @@ results/
 .pytest_cache/
 .coverage
 htmlcov/
+coverage.xml
